@@ -14,26 +14,26 @@ Andrés Vergara Cano
 Andrés
 Daniel Terán
 Secciones de la Wiki
-1. [Descripción General del Proyecto](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#descripci%C3%B3n-general-del-proyecto)
+1. [Descripción General del Proyecto]()
 Objetivos
 Público objetivo
 Funcionalidades principales
-2. [Arquitectura del Proyecto](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#arquitectura-del-proyecto)
+2. [Arquitectura del Proyecto]()
 Descripción de la arquitectura
 Estructura del código
 Patrones de diseño utilizados
-3. [Guía de Instalación](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#gu%C3%ADa-de-instalaci%C3%B3n)
+3. [Guía de Instalación]()
 Requisitos previos
 Pasos para clonar y ejecutar el proyecto
-4. [Uso de la Aplicación](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#uso-de-la-aplicaci%C3%B3n)
+4. [Uso de la Aplicación]()
 Guía rápida de uso
 Descripción de las funcionalidades
-5. [Contribución](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#contribuci%C3%B3n)
+5. [Contribución]()
 Normas para contribuir
 Estructura de los Pull Requests
-6. [Preguntas Frecuentes](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#preguntas-frecuentes)
+6. [Preguntas Frecuentes]()
 Respuestas a problemas comunes
-7. [Licencia](https://github.com/ICM2430/FitPulse/wiki/_new?wiki%5Bname%5D=_Footer#licencia)
+7. [Licencia]()
 Detalles sobre la licencia del proyecto
 Descripción General del Proyecto
 Objetivos
