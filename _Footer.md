@@ -50,29 +50,4 @@ Respuestas a problemas comunes
 7. [Licencia]()
 
 Detalles sobre la licencia del proyecto
-Descripción General del Proyecto
-Objetivos
-El objetivo de FitPulse es proporcionar a los usuarios una herramienta que les permita llevar un registro de sus actividades físicas, dieta, y otros hábitos relacionados con la salud, para promover un estilo de vida equilibrado y activo.
 
-Público Objetivo
-La aplicación está dirigida a personas interesadas en mejorar su salud física y mental, ya sean principiantes o atletas experimentados.
-
-Funcionalidades Principales
-Seguimiento de Actividad Física: Registra ejercicios y actividades diarias.
-Estadísticas y Gráficas: Visualiza el progreso a través de gráficos y estadísticas.
-Recordatorios y Notificaciones: Establece metas y recibe recordatorios para cumplirlas.
-
-Arquitectura del Proyecto
-
-Descripción de la Arquitectura
-
-¿?
-
-Estructura del Código
-El proyecto se divide en los siguientes módulos:
-¿?
-
-
-
-Licencia
-Este proyecto está licenciado bajo la MIT License.
