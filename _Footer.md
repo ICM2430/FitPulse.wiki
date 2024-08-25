@@ -28,32 +28,5 @@ Daniel Terán
 # Público objetivo
 # Funcionalidades principales
 
-## 2. [Arquitectura del Proyecto]()
 
-# Descripción de la arquitectura
-# Estructura del código
-# Patrones de diseño utilizados
-
-## 3. [Guía de Instalación]()
-
-# Requisitos previos
-# Pasos para clonar y ejecutar el proyecto
-
-## 4. [Uso de la Aplicación]()
-
-# Guía rápida de uso
-# Descripción de las funcionalidades
-
-## 5. [Contribución]()
-
-# Normas para contribuir
-# Estructura de los Pull Requests
-
-## 6. [Preguntas Frecuentes]()
-
-# Respuestas a problemas comunes
-
-## 7. [Licencia]()
-
-# Detalles sobre la licencia del proyecto
 
