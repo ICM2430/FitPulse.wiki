@@ -15,7 +15,7 @@ Andrés Vergara Cano
 Andrés
 Daniel Terán
 
-### ## Secciones de la Wiki
+### Secciones de la Wiki
 
 ## 1. [Descripción General del Proyecto]()
 
