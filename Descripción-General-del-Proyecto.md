@@ -1,4 +1,4 @@
-### ## Descripción General del Proyecto
+### Descripción General del Proyecto
 
 ## Objetivos
 
@@ -11,6 +11,5 @@ La aplicación está dirigida a personas interesadas en mejorar su salud física
 ## Funcionalidades Principales
 
 Seguimiento de Actividad Física: Registra ejercicios y actividades diarias.
-Monitoreo de Dieta: Lleva un registro de las comidas y calorías consumidas.
 Estadísticas y Gráficas: Visualiza el progreso a través de gráficos y estadísticas.
 Recordatorios y Notificaciones: Establece metas y recibe recordatorios para cumplirlas.
