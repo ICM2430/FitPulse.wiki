@@ -9,10 +9,15 @@ FitPulse es una aplicación móvil desarrollada en Android Studio por el grupo P
 ## Integrantes del Proyecto
 
 Simón
+
 Alejandra
+
 Juan Felipe Morales
+
 Andrés Vergara Cano
+
 Andrés
+
 Daniel Terán
 
 ### Secciones de la Wiki
