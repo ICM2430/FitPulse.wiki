@@ -2,7 +2,7 @@
 
 ## Objetivos
 
-El objetivo de FitPulse es proporcionar a los usuarios una herramienta que les permita llevar un registro de sus actividades físicas, dieta, y otros hábitos relacionados con la salud, para promover un estilo de vida equilibrado y activo.
+El objetivo de FitPulse es proporcionar a los usuarios una herramienta que les permita llevar un registro de sus actividades físicas, y otros hábitos relacionados con la salud, para promover un estilo de vida equilibrado y activo en el ambito deportivo.
 
 ## Público Objetivo
 
