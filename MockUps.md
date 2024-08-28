@@ -1,1 +1,2 @@
-[https://github.com/ICM2430/FitPulse/blob/main/MockUps/Mockups%20FellInLove.pdf](MockUps/Mockups FellInLove.pdf)
+[https://github.com/ICM2430/FitPulse/blob/main/MockUps/Mockups%20FellInLove.pdf]([FitPulse](https://github.com/ICM2430/FitPulse/tree/main)/[MockUps](https://github.com/ICM2430/FitPulse/tree/main/MockUps)
+/Mockups FellInLove.pdf)
