@@ -1,1 +1,1 @@
-[https://github.com/ICM2430/FitPulse/blob/main/MockUps/Mockups%20FellInLove.pdf](asa)
+[https://github.com/ICM2430/FitPulse/blob/main/MockUps/Mockups%20FellInLove.pdf]
