@@ -24,9 +24,8 @@ Daniel Terán
 ### Secciones de la Wiki
 
 ## Descripción General del Proyecto
-# Objetivos
-# Público objetivo
-# Funcionalidades principales
+# Historias de Usuario y Diagrama De Clases
+# MockUps
 
 
 
