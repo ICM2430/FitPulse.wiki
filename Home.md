@@ -23,9 +23,13 @@ Daniel Terán
 
 ### Secciones de la Wiki
 
-## Descripción General del Proyecto(https://github.com/ICM2430/FitPulse/wiki/Descripci%C3%B3n-General-del-Proyecto)
+## Descripción General del Proyecto
+(https://github.com/ICM2430/FitPulse/wiki/Descripci%C3%B3n-General-del-Proyecto)
+
 # Historias de Usuario y Diagrama De Clases
+(https://github.com/ICM2430/FitPulse/wiki/Historias-De-Usuario-y-Diagrama-de-Clases)
 # MockUps
+(https://github.com/ICM2430/FitPulse/wiki/MockUps)
 
 
 
