@@ -22,8 +22,7 @@ Daniel Terán
 
 ### Secciones de la Wiki
 
-## 1. [Descripción General del Proyecto]()
-
+## Descripción General del Proyecto
 # Objetivos
 # Público objetivo
 # Funcionalidades principales
