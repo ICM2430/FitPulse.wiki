@@ -9,7 +9,7 @@ FitPulse es una aplicación móvil desarrollada en Android Studio por el grupo P
 ## Integrantes del Proyecto
 
 Simón
-![Foto Simon](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/simon.jpg)
+![Foto Simon](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/simon.jpg){: width="400px"}
 Alejandra
 ![alejandra](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/aleja.jpg)
 Juan Felipe Morales
