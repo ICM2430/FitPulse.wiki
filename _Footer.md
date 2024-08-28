@@ -9,16 +9,17 @@ FitPulse es una aplicación móvil desarrollada en Android Studio por el grupo P
 ## Integrantes del Proyecto
 
 Simón
-
+![Foto Simon](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/simon.jpg)
 Alejandra
-
+![alejandra](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/aleja.jpg)
 Juan Felipe Morales
-
+![juan felipe](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/juanfe.jpg)
 Andrés Vergara Cano
-
+![Andres Vergara](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/Andres%20cano.jpg)
 Andrés
-
+![Andres](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/andres.jpg)
 Daniel Terán
+![Daniel Teran](https://github.com/ICM2430/FitPulse/blob/main/wiki_images/teran.jpg)
 
 ### Secciones de la Wiki
 
